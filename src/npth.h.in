@@ -339,7 +339,6 @@ int npth_usleep(unsigned int usec);
 unsigned int npth_sleep(unsigned int sec);
 
 pid_t npth_waitpid(pid_t pid, int *status, int options);
-int npth_system(const char *cmd);
 #define npth_sigmask pthread_sigmask
 int npth_sigwait(const sigset_t *set, int *sig);
 
